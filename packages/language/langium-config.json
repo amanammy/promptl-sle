@@ -1,0 +1,16 @@
+{
+    "projectName": "PromptL",
+    "languages": [
+        {
+            "id": "prompt-l",
+            "grammar": "src/prompt-l.langium",
+            "fileExtensions": [
+                "pl"
+            ],
+            "textMate": {
+                "out": "syntaxes/prompt-l.tmLanguage.json"
+            }
+        }
+    ],
+    "out": "src/generated"
+}
